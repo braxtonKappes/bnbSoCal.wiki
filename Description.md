@@ -1,0 +1,1 @@
+bnbSoCal is a Airbnb clone where users can host or book homes for vacation.
