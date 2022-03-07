@@ -10,7 +10,7 @@ This page displays all the spots for booking.
 
 This page displays a singular spot with reviews.
 
-### `/spots/host`
+### `/host`
 
 This page displays a form to host a spot.
 
