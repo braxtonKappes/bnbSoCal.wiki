@@ -4,16 +4,25 @@
    * Users must be logged in to access the app.
 
 ### 2. Spots
-   * Users can host(create) spots.
-   * Users can edit and delete spots that they host.
-   * Users can view spots hosted by others.
+   * (C)Users can host(create) spots.
+   * (UD)Users can edit and delete spots that they host.
+   * (R)Users can view spots hosted by others.
 
 ### 3. Reviews
-   * Users can create reviews on spots
-   * Users can edit and delete reviews they make.
-   * Users can view reviews from others as well as their own.
+   * (C)Users can create reviews on spots.
+   * (UD)Users can edit and delete reviews they make.
+   * (R)Users can view reviews from others as well as their own.
 
-### 4. Bookings
-   * Users can create reviews on spots
-   * Users can edit and delete reviews they make.
-   * Users can view reviews from others as well as their own.
+### 4. Favorites
+   * (C)Users can mark spots as favorites.
+   * (D)Users can delete favorites.
+   * (R)Users can view favorites.
+
+### 5. Bookings
+   * (C)Users can book a spot.
+   * (UD)Users can delete and update a booking.
+   * (R)Users can view their bookings.
+
+### 6. Google Maps (Bonus)
+
+### 7. Messaging (Bonus)
