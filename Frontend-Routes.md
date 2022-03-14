@@ -14,7 +14,3 @@ This page displays a singular spot with reviews.
 
 This page displays a form to host a spot.
 
-### `/spots/favorites`
-
-User can see all the spots they favorited.
-
