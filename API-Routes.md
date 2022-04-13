@@ -1,5 +1,5 @@
 # Session
-### `POST` - `/api/session`
+### `POST /api/session`
  - Login User
  - Restore User
 ### `DELETE` - `/api/session`
